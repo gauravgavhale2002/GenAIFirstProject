@@ -1,0 +1,9 @@
+.app-header{padding:12px 0;color:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{font-size:24px}
+.title{font-size:20px;margin:0}
+.left-controls{display:flex;align-items:center;gap:8px}
+.home-btn{border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+.home-btn:focus{outline:none}
+.container{display:flex}

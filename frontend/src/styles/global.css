@@ -1,0 +1,4 @@
+body{font-family: Arial, sans-serif;margin:0;padding:0;background:#f7f9fb;color:#111}
+.container{max-width:1024px;margin:0 auto;padding:16px}
+.app-header .container{display:flex;align-items:center;gap:12px}
+.title{color:#fff;margin:0}
